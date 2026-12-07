@@ -1,0 +1,13 @@
+{
+  "name": "body-recomposition-tracker",
+  "version": "1.0.0",
+  "description": "Your weight and body trackers, custom metrics, food diary, workouts, meal plans and logging streaks. Your own Body Recomposition Tracker data, read-only; connect with a one-time code from the Body Recomposition Tracker app. By Adelyons.",
+  "mcpServers": {
+    "strivly": {
+      "type": "http",
+      "url": "https://mcp.adelyons.com/strivly/mcp",
+      "timeout": 30000
+    }
+  },
+  "contextFileName": "GEMINI.md"
+}
