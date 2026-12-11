@@ -16,7 +16,7 @@ gemini extensions install https://github.com/adelyons-mcp/body-recomposition-tra
 1. In the Body Recomposition Tracker app, open **Settings → Pro → Connect an AI assistant** and tap Connect. You get an 8-character
    code that works once, for ten minutes.
 2. In Gemini CLI, run `/mcp auth strivly`. Your browser opens the authorize page; type the code.
-3. Ask in plain words. Tools: `list_trackers`, `tracker_history`, `food_summary`, `workouts`, `meal_plans`, `streaks_and_recent`, `profile_and_plan`.
+3. Ask in plain words. Tools: `list_trackers`, `tracker_history`, `food_summary`, `workouts`, `meal_plans`, `streaks_and_recent`, `profile_and_plan`, `log_food`, `log_tracker_value`.
 
 Disconnect any time from the same screen in the app. Some apps include this with their paid plan
 or Pro; the app's Connect screen says so.
